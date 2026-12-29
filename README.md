@@ -14,7 +14,7 @@ MySQL accepts connections only from the EC2 instance's security group.
 
 - Terraform 1.5 or later
 - AWS CLI, configured with `aws configure`
-- An AWS account with a default VPC in the chosen region (default `us-east-1`)
+- An AWS account with a default VPC in the chosen region (default `ap-southeast-2`)
 
 ## Usage
 
