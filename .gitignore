@@ -1,0 +1,14 @@
+# State files contain the database password in plain text. Never commit them.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+
+# Credentials
+.env
+*.pem
+*.csv
